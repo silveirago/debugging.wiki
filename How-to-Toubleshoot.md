@@ -1,5 +1,3 @@
-## Troubleshooting / Finding the Problem
-
 ### Start Using the Codes in This Folder
 Test your buttons and potentiometers to see if they are working correctly. They should have a steady response, like HIGH/LOW for buttons and 0-1023 for potentiometers. If they are not working fine with these examples, there might be a problem in your circuit.
 
