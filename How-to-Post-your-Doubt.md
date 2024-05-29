@@ -1,0 +1,3 @@
+A great part of this course is that you have a group where I and your classmates can help you out with your questions. However, it can get complicated to help you if we don't have enough information. So, in this video, I'll show you the best way to post your doubts.
+
+**[Watch the video here!](https://course.musiconerd.com/products/23c642ac-a924-4aa6-a05f-85cef105a1f8/categories/1cf0369a-1113-4ee7-a2c8-98150032a7f7/posts/3ed51f28-4009-41c5-9746-7749510c2974)**
