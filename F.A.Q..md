@@ -13,5 +13,5 @@
 
 Look for: //MIDI_CREATE_DEFAULT_INSTANCE();
 Check the comment status:
-If the line starts with //, remove the //.
-If the line does not start with //, add // at the beginning.
+- If the line starts with //, remove the //.
+- If the line does not start with //, add // at the beginning.
