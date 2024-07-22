@@ -7,8 +7,10 @@
 - Increase `potMin` if your pot is not reaching 0.
 - Decrease `potMax` if it's not reaching 127.
 
-**Q: ERROR: MIDI not Declared
+**Q: ERROR: MIDI not Declared.**
+
 **A:** Did you add the MIDI library? If yes, follow these steps:
+
 Look for: //MIDI_CREATE_DEFAULT_INSTANCE();
 Check the comment status:
 If the line starts with //, remove the //.
